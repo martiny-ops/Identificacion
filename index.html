@@ -1,66 +1,38 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
+
 <head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Credencial de Identidad</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
+    <title>Credencial</title>
 </head>
+<h1 class="titulo">Identificacion</h1>
 <body>
+    <main class="tarjeta">
+        <section class="Foto">
+            <img src="./ejemplo-de-fotografia-fondo-negro.webp" alt="Foto de perfil" class="Foto">
+            <span class="insignia">FRONTEND</span>
+        </section>
 
-    <main class="contenedor-principal">
-
-        <div class="credencial">
-
-            <span class="insignia">BOOTCAMP 2026</span>
-
-            <header class="credencial-header">
-                <h1>Documento de Identidad</h1>
-            </header>
-
-            <section class="credencial-cuerpo">
-
-                <div class="foto-contenedor">
-                    <img src="./expresión-facial-del-hombre-joven-imagen-de-stock.webp" alt="Foto de perfil de Pepito">
-                </div>
-
-                <div class="datos-contenedor">
-                    <h2>Pepito Pérez</h2>
-                    <p class="rol">Desarrollador Frontend</p>
-
-                    <hr class="separador">
-
-                    <ul class="lista-datos">
-                        <li>
-                            <i class="fa-solid fa-id-card icono"></i>
-                            <span><strong>ID:</strong> 195049473</span>
-                        </li>
-                        <li>
-                            <i class="fa-solid fa-cake-candles icono"></i>
-                            <span><strong>Nacimiento:</strong> 10/04/2001</span>
-                        </li>
-                        <li>
-                            <i class="fa-solid fa-venus-mars icono"></i>
-                            <span><strong>Sexo:</strong> Masculino</span>
-                        </li>
-                        <li>
-                            <i class="fa-solid fa-droplet icono"></i>
-                            <span><strong>Sangre:</strong> A+</span>
-                        </li>
-                    </ul>
-                </div>
-            </section>
-
-            <footer class="credencial-footer">
-                <p>identificacion</p>
-            </footer>
-
-        </div>
+        <section class="datos">
+            <p><i class="fa-solid fa-user icono-dato"></i> Nombre: Pepito Perez</p>
+            <p><i class="fa-solid fa-briefcase icono-dato"></i> Rol: Desarrollador frontend</p>
+            <p><i class="fa-solid fa-code icono-dato"></i> Tecnologia favorita: Css</p>
+            <p><i class="fa-solid fa-gamepad icono-dato"></i> Hobby: Programar</>
+            <p><i class="fa-solid fa-quote-left icono-dato"></i> Frase personal: El que no corre vuela</p>
+            <p><i class="fa-solid fa-location-dot icono-dato"></i> Ciudad: Bogotá</p>
+            <p><i class="fa-solid fa-envelope icono-dato"></i> Correo: pepitoperez@gmail.com</p>
+            <p><i class="fa-brands fa-github icono-dato"></i> Github: https://github/pepito-perez</p>
+        </section>
     </main>
 
+    <footer class="pie">
+        <h5>Hecho por Martiny</h5>
+    </footer>
+
 </body>
+
 </html>
